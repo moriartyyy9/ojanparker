@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Spider-Man | Home</title>
+
+    <!-- BOOTSTRAP -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- CSS SENDIRI -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <style>
+        /* tambahan CSS khusus jam supaya terlihat */
+        #jam {
+            font-size: 24px;
+            color: #fff;           /* terlihat di atas banner */
+            margin-top: 10px;
+            position: relative;
+            z-index: 10;           /* di atas banner image */
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-danger">
+    <div class="container">
+        <a class="navbar-brand" href="index.html">SPIDER-MAN</a>
+        <div>
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+                <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<header class="banner">
+    <h1>WELCOME TO THE AMAZING WORLD OF SPIDER-MAN :P </h1>
+    <!-- Jam digital -->
+    <p id="jam"></p>
+</header>
+
+<footer>
+    <p>©️ 2026 | Jauza Shidqya Wiguna | 251011700932</p>
+</footer>
+
+<!-- JS -->
+<script src="js/script.js"></script>
+<script>
+    // JS tambahan untuk jam, aman untuk semua halaman
+    window.addEventListener("DOMContentLoaded", function() {
+        function updateJam() {
+            const now = new Date();
+            const jam = String(now.getHours()).padStart(2,'0');
+            const menit = String(now.getMinutes()).padStart(2,'0');
+            const detik = String(now.getSeconds()).padStart(2,'0');
+
+            const el = document.getElementById("jam");
+            if(el){
+                el.style.display = "block";  // pastikan terlihat
+                el.textContent = `${jam}:${menit}:${detik}`;
+            }
+        }
+
+        updateJam();
+        setInterval(updateJam, 1000);
+    });
+</script>
+
+</body>
+</html>

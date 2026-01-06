@@ -1,0 +1,68 @@
+/* 1. RESET BODY */
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #111;
+  color: #035cdae0;
+}
+
+/* 2. BANNER */
+.banner{
+  height: 300px;
+  background-image: url("../img/apa.jpg");
+  background-size: cover;
+  background-position: center;
+  text-align:center;
+  padding-top:100px
+}
+
+/* 3. JUDUL BANNER */
+.banner h1{
+  font-size:32px;
+  margin:0;
+}
+
+/* 4. JAM */
+#jam {
+    font-size: 24px;
+    color: #fff;
+    margin-top: 10px;
+    position: relative;
+    z-index: 10;
+    text-align: center;
+}
+
+/*5 FONT BANNER */
+.banner h1{
+    font-size: 20px;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+/*6 FOOTER */
+footer{
+    background: #000;
+    color: #fff;
+    text-align: center;
+    padding: 15px 0;
+    margin-top: 30px;
+    font-size: 14px;
+}
+
+/*7 NAVBAR */
+.navbar-brand{
+    font-size: 22px;
+    font-weight: 700;
+    color: #ff0000 !important;
+} 
+
+/*8 Font */
+body{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif
+}
+
+/*9 color */
+body{
+    background-color: #111 !important;
+    color: #fff;
+}
